@@ -430,6 +430,19 @@ with st.expander("Explore occupation data table"):
 
 # ── Credits panel ──────────────────────────────────────────────────────────────
 st.markdown("<br>", unsafe_allow_html=True)
+
+st.markdown("""
+<div style='background:#F8FAFC; border:1px solid #E2E8F0; border-radius:10px; padding:14px 20px; margin-bottom:4px; display:flex; align-items:center; gap:12px'>
+<span style='color:#475569; font-size:0.9rem'>
+Built by <b style='color:#0F172A'>Silvio Sangineto</b> &nbsp;·&nbsp;
+<a href='https://www.linkedin.com/in/silviosangineto/' target='_blank'
+   style='color:#2563EB; text-decoration:none; font-weight:600'>
+  LinkedIn
+</a>
+</span>
+</div>
+""", unsafe_allow_html=True)
+
 with st.expander("Credits & data sources", expanded=False):
     st.markdown("""
 ### Research
@@ -462,4 +475,7 @@ Editors: Ajay K. Agrawal · Anton Korinek · Erik Brynjolfsson
 ---
 *This visualisation is a non-commercial educational tool. All data is derived from the
 NBER Working Paper cited above. No endorsement by the authors or NBER is implied.*
+
+### App
+Built by **Silvio Sangineto** · [linkedin.com/in/silviosangineto](https://www.linkedin.com/in/silviosangineto/)
 """)
